@@ -90,6 +90,7 @@ graphify-out/*
 # Kiro local workspace state
 .kiro/
 9router-*
+/dist-windows-vps*
 
 # Local sensitive / temp files
 .engine-token.txt
